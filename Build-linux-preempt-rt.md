@@ -20,5 +20,4 @@ Install modules and headers
 
     $ make ARCH=arm O=build INSTALL_MOD_PATH=dist modules_install
     $ make ARCH=arm O=build INSTALL_HDR_PATH=dist headers_install
-    $ find build/dist -name .install -delete
-    $ find build/dist -name ..install.cmd -delete
+    $ find build/dist -name .install -delete -o -name ..install.cmd -delete
