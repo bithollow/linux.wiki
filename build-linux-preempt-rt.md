@@ -15,8 +15,7 @@ Build
 $ source $PATH_TO_TOOLS/setenv.sh
 $ cd $LINUX_SRC
 $ mkdir build
-$ make ARCH=arm O=build bcmrpi_defconfig
-$ make ARCH=arm O=build menuconfig # enable full rt
+$ make ARCH=arm O=build bcmrpi_preempt_rt_defconfig
 $ make ARCH=arm O=build CROSS_COMPILE=arm-linux-gnueabihf- j$CORE_NUM
 ```
 
