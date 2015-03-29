@@ -15,3 +15,10 @@ Build
     $ make ARCH=arm O=build bcmrpi_defconfig
     $ make ARCH=arm O=build menuconfig # enable full rt
     $ make ARCH=arm O=build CROSS_COMPILE=arm-linux-gnueabihf- j$CORE_NUM
+
+Install modules and headers
+
+    $ make ARCH=arm O=build INSTALL_MOD_PATH=dist modules_install
+    $ make ARCH=arm O=build INSTALL_HDR_PATH=dist headers_install
+    $ find build/dist -name .install -delete
+    $ find build/dist -name ..install.cmd -delete
