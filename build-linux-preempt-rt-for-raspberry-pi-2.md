@@ -1,18 +1,17 @@
 This assume you have installed a minimum Debian Wheezy, it suits for Raspberry Pi 2 Model B
 
+Refer [create minimal debian rootfs](https://github.com/bithollow/docs/wiki/create-minimal-debian-rootfs) to create a cross compiling rootfs. Use qemu chroot so RPI cross compile toolchain is not required.
+
 Install build dependentancies
 
 ```shell
-$ sudo dpkg --add-architecture i386 
-$ sudo apt-get update
-$ sudo apt-get install libc6:i386
-$ sudo apt-get install build-essential ncurses-dev ia32-libs bc 
+$ sudo apt-get install build-essential ncurses-dev bc file tree 
 ```
 
 Build
 
 ```shell
-$ source $PATH_TO_TOOLS/setenv.sh
+$ sudo chroot cross-compile-rootfs
 $ cd $LINUX_SRC
 $ mkdir build
 $ make ARCH=arm O=build bcm2709_preempt_rt_defconfig
