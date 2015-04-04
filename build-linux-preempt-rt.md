@@ -1,4 +1,4 @@
-This assume you have installed a minimum Debian Wheezy
+This assume you have installed a minimum Debian Wheezy, it suits for building kernel for Raspberry Pi Module A/A+/B/B+/Compute module
 
 Install build dependentancies
 
