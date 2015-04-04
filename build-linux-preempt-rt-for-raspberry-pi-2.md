@@ -1,4 +1,4 @@
-This assume you have installed a minimum Debian Wheezy
+This assume you have installed a minimum Debian Wheezy, it suits for Raspberry Pi 2 Model B
 
 Install build dependentancies
 
