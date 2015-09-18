@@ -5,7 +5,7 @@ Refer [create minimal debian rootfs](https://github.com/bithollow/docs/wiki/crea
 Install build dependentancies
 
 ```shell
-$ sudo apt-get install build-essential ncurses-dev bc file tree 
+$ sudo apt-get install build-essential libncurses5-dev ncurses-dev bc file tree 
 ```
 
 Build
