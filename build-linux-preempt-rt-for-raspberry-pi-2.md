@@ -7,7 +7,12 @@ Install build dependentancies
 ```shell
 $ sudo apt-get install build-essential libncurses5-dev ncurses-dev bc file tree 
 ```
+Clean - Skip this step when your first build
 
+```shell
+$ cd $LINUX_SRC
+$ make ARCH=arm O=build mrproper -j4
+```
 Build
 
 ```shell
