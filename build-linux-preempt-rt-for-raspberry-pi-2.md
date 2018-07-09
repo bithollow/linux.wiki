@@ -5,6 +5,8 @@ Refer [create minimal debian rootfs](https://github.com/bithollow/docs/wiki/crea
 Install build dependentancies
 
 ```shell
+$ sudo dpkg --add-architectrue armhf
+$ sudo apt-get update
 $ sudo apt-get install build-essential crossbuild-essential-armhf pkg-config:armhf libncurses5-dev ncurses-dev bc file tree gawk
 ```
 Clean - Skip this step when your first build
